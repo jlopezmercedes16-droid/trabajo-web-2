@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Resultados</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+<h2>Resultados de búsqueda</h2>
+
+<div id="resultados"></div>
+
+</div>
+
+<script src="carrito.js"></script>
+
+<script>
+
+const params = new URLSearchParams(window.location.search);
+
+let busqueda = params.get("q").toLowerCase();
+
+let productos = [
+
+{name:"Abrigo rojo", precio:2000, pagina:"Ropa.html"},
+{name:"Blusa", precio:1500, pagina:"Ropa.html"},
+{name:"Sofa", precio:8000, pagina:"Muebles.html"},
+{name:"Televisor", precio:12000, pagina:"Eletrodomesticos.html"}
+
+];
+
+let resultados = document.getElementById("resultados");
+
+productos.forEach(p => {
+
+if(p.name.toLowerCase().includes(busqueda)){
+
+resultados.innerHTML += `
+
+<div class="card mb-3 p-3">
+
+<h4>${p.name}</h4>
+
+<p>$${p.precio}</p>
+
+<a href="${p.pagina}" class="btn btn-primary">Ver producto</a>
+
+</div>
+
+`;
+
+}
+
+});
+
+</script>
+
+</body>
+</html>

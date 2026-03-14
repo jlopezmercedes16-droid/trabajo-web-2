@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+      .logo{
+        height: 100px;
+        width: 100px;
+      }
+    </style>
+
+
+
+
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top ">
+      <img src="imgs45/logo.png"class= "logo" alt="">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Matsujara</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">inicio</a>
+        </li>
+        
+        <li class="nav-item">
+        <a class="nav-link" href="carrito.html">
+        Carrito 🛒 <span id="contador"></span>
+        </a>
+       </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Categoria de Producto
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Ropa.html">Ropa</a></li>
+            <li><a class="dropdown-item" href="Muebles.html">Muebles</a></li>
+            <li><a class="dropdown-item" href="Eletrodomesticos.html">Electrodomésticos</a></li>
+
+            <li><hr class="dropdown-divider"></li>
+            
+          </ul>
+        </li>
+        
+      </ul>
+
+
+      <form onsubmit="buscarGlobal(event)" class="d-flex">
+<input 
+class="form-control me-2"
+type="search"
+placeholder="Buscar producto..."
+id="buscador">
+<button class="btn btn-outline-success">Buscar</button>
+</form>
+
+
+   
+     
+
+
+
+
+    </div>
+  </div>
+</nav>
+<div id="mensaje" class="container mt-3"></div>
+
+
+<header id="inicio" class="bg-dark text-white text-center py-5 mt-5" >
+<div class="container">
+  <h1>   '' </h1>
+  <h1>Bienvenido a Matsujara</h1>
+  
+  <p>Mejores precios</p>
+  <a  href="oferta" >ver ofertas</a>
+</div>
+</header>
+
+
+
+<section id="mujeres"class= "py-4">
+  <div class="row">
+    <div class="col-md-4">
+      <div class="card producto" style="width: 18rem;">
+      <img src="imgs45/muejer1.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+      <h5 class="card-title">Conjunto sueter y pantalon</h5>
+      <p class="card-text">2300</p>
+      <button class="btn btn-primary"
+       onclick="agregarCarrito('conjunto sueter ',2300)"> 
+       Comprar
+       </button>
+       </div>
+     </div>
+    </div>
+
+
+     <div class="col-md-4">
+      <div class="card producto" style="width: 18rem;">
+      <img src="imgs45/mujer2.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+      <h5 class="card-title">Conjunto blusa y pantalon jeans</h5>
+      <p class="card-text">5000</p>
+      <button class="btn btn-primary"
+       onclick="agregarCarrito('conjunto blusa y pantalon jeans',5000)"> 
+       Comprar
+       </button>
+       </div>
+     </div>
+    </div>
+
+
+     <div class="col-md-4">
+      <div class="card producto" style="width: 18rem;">
+      <img src="imgs45/mujer3.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+      <h5 class="card-title">Blusa </h5>
+      <p class="card-text">$950</p>
+      <button class="btn btn-primary"
+       onclick="agregarCarrito('blusa',950)"> 
+       Comprar
+       </button>
+       </div>
+     </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+<section id="hombres" class="py-4">
+  <div class="row">
+    <div class="col-md-4">
+
+    </div>
+
+    <div class="col-md-4">
+      <div class="card producto" style="width: 18rem;">
+      <img src="imgs45/hombre1.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+      <h5 class="card-title">conjunto</h5>
+      <p class="card-text">3500</p>
+      <button class="btn btn-primary"
+       onclick="agregarCarrito('conjunto',3500)"> 
+       Comprar
+       </button>
+       </div>
+     </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card producto" style="width: 18rem;">
+      <img src="imgs45/hombre2.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+      <h5 class="card-title">Abrigo con capucha</h5>
+      <p class="card-text">$1500</p>
+      <button class="btn btn-primary"
+       onclick="agregarCarrito('Abrigo con capucha',1500)"> 
+       Comprar
+       </button>
+       </div>
+     </div>
+    </div>
+
+
+    <div class="col-md-4">
+      <div class="card producto" style="width: 18rem;">
+      <img src="imgs45/hombre3.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+        
+      <h5 class="card-title">Abrigo rojo </h5>
+      <p class="card-text">$2000</p>
+     <button class="btn btn-primary"
+      onclick="agregarCarrito('Abrigo rojo',2000)">
+      Comprar
+     </button>
+
+       </div>
+     </div>
+    </div>
+
+
+    <div class="col-md-4">
+      <div class="card producto" style="width: 18rem;">
+      <img src="imgs45/hombres4.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+      <h5 class="card-title">camisa a cuadros</h5>
+      <p class="card-text">1500</p>
+      <button class="btn btn-primary"
+       onclick="agregarCarrito('Camisa',1500)"> 
+       Comprar
+       </button>
+
+       
+       </div>
+     </div>
+    </div>
+
+
+
+
+  </div>
+
+</section>
+
+
+
+
+
+
+<footer class="bg-dark text-center text-white py-3" >
+  <p>Matsujara / todos los derechos reservados</p>
+  <p>Trabajo de Informatica UASD 2026</p>
+</footer>
+   
+    
+   <script src="carrito.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
